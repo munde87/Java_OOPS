@@ -60,10 +60,8 @@ public class Book {
                     book[i].display();
                     System.out.print("Please enter no of copies required: ");
                     int num = sc.nextInt();
-                    sc.nextLine();
                     if(num <= book[i].stock){
                         double pr = num * book[i].price;
-                        book[i].stock = -num;
                         System.out.println("Your total for "+num+ " Copies is: "+pr);
                     }
                     else{
@@ -73,7 +71,7 @@ public class Book {
 
             }
             if(!isFound){
-                    System.out.print("Sorry this Book is not Avaliable, Try next Time");
+                    System.out.println("Sorry this Book is not Avaliable, Try next Time");
             }
         }
     }
