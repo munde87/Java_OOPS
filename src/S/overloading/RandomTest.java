@@ -3,7 +3,7 @@
  * To change this template file, choose Tools | Templates
  * and open the template in the editor.
  */
-package S.Random;
+package S.overloading;
 
 /**
  *
@@ -19,3 +19,5 @@ public class RandomTest {
         System.out.println("6 didgit random number: " +r1);
     }
 }
+
+
