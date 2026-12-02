@@ -42,12 +42,10 @@ class Character{
 public class CharacterChecker {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        
         System.out.print("Please enter the character: ");
         char ch = sc.next().charAt(0);
-        
-        Character c = new Character(ch);
-        c.getCharacter();
+        Character chh = new Character(ch);
+        chh.getCharacter();
         
      
     }
