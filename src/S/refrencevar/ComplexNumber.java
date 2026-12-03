@@ -38,6 +38,27 @@ class Complex{
         temp.img = img + c.img;
         return temp;
     }
+        public Complex subComplex(Complex c){
+        Complex temp = new Complex();
+        temp.real = real - c.real;
+        temp.img = img - c.img;
+        return temp;
+    }
+    
+        public Complex mulComplex(Complex c){
+        Complex temp = new Complex();
+        temp.real = real * c.real;
+        temp.img = img * c.img;
+        return temp;
+    }
+ 
+        public Complex divComplex(Complex c){
+        Complex temp = new Complex();
+        temp.real = real / c.real;
+        temp.img = img / c.img;
+        return temp;
+    }
+    
 }
 
 public class ComplexNumber {
@@ -51,7 +72,17 @@ public class ComplexNumber {
         Complex c3 = c1.addComplex(c2);
         System.out.println("Complex Addition is: ");
         c3.diplay();
+        
+        Complex c4 = c1.subComplex(c2);
+        System.out.println("Complex Substration is: ");
+        c4.diplay();
 
+        Complex c5 = c1.mulComplex(c2);
+        System.out.println("Complex Multiplication is: ");
+        c5.diplay();        
 
+        Complex c6 = c1.divComplex(c2);
+        System.out.println("Complex Division is: ");
+        c6.diplay(); 
     }
 }
