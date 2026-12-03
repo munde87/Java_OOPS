@@ -9,13 +9,15 @@ package S.refrencevar;
  *
  * @author Dell
  */
+//object return
+
 class Testob{
     int a;
     Testob(int x){
         a = x;
     }
         public Testob incrBy(){
-           Testob temp = new Testob(a+10);
+           Testob temp = new Testob(a+10); //object return
            return temp;
         
     }

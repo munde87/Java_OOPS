@@ -9,13 +9,15 @@ package S.refrencevar;
  *
  * @author Dell
  */
+//object reference
+
  class PassByobject {
     int a, b;
     PassByobject(int a, int b){
         this.a = a;
         this.b = a;
     }
-    public boolean equals(PassByobject o){
+    public boolean equals(PassByobject o){ //object reference
         if(o.a == a && o.b == b){
             return true;
         }
