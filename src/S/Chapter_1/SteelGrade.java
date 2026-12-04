@@ -10,6 +10,8 @@ package S.Chapter_1;
  *
  * @author Dell
  */
+import java.util.Scanner;
+
 class Steel{
     int hardness;
     double carbon;
@@ -44,8 +46,15 @@ class Steel{
 }
 
 public class SteelGrade {
-    public static void main(String[] args){
-        Steel s = new Steel(60, 0.8, 5800);
+       public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Please enter the hardness of steel: ");
+        int h = sc.nextInt();
+        System.out.print("Please enter the carbon content of steel: ");
+        double c = sc.nextDouble();
+        System.out.print("Please enter the tensile strength of steel: ");
+        int t = sc.nextInt();
+        Steel s = new Steel(h, c, t);
         s.getSteelGrade();
     }
 }
