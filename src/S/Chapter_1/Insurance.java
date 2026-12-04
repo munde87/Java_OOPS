@@ -94,8 +94,12 @@ public class Insurance {
             String loc = sc.next();
             System.out.print("Please enter the gender of customer (male /female): ");
             String gender = sc.next();
+            
+            
             Customer cu = new Customer(health,age,gender,loc);
             cu.getPremium(sc);
+            
+            
             System.out.print("DO you want to continue again(y/n): ");
             ch = sc.next().charAt(0);
         }
