@@ -1,3 +1,5 @@
+package S.dynamicRequirment;
+
 
 import java.util.Scanner;
 
