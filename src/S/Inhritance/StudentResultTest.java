@@ -108,7 +108,7 @@ class Result extends Univercity{
 public class StudentResultTest {
     public static void main(String[] args){
        Result r = new Result();
-       r.setStudentDetails(1, "Ash", 90, 80, 70, 60, 50);
+       r.setStudentDetails(1, "smash", 99, 89, 90, 98, 98);
        r.getResult();
        
     }
