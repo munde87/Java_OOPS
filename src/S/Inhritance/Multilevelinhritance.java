@@ -98,6 +98,10 @@ class DemoShipment {
 
         vol = s1.getVolume();
         System.out.println("Volume of shipment1 is " + vol);
-        System.out.println("Weight of shipment1 is " + shipment1.weight);
-        System.out.println("Shipping cost: $" + shipment1.cost);
-        System.out.println();
+        System.out.println("Weight of shipment1 is " + s1.weight);
+        System.out.println("Shipping cost: $" + s1.cost);
+        System.out.println("Weight of shipment1 is " + s2.weight);
+        System.out.println("Shipping cost: $" + s2.cost);
+        
+    }
+}
