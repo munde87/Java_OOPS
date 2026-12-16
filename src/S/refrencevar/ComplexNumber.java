@@ -58,6 +58,7 @@ class Complex{
         temp.img = img / c.img;
         return temp;
     }
+        
     
 }
 
